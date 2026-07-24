@@ -33,12 +33,12 @@ export function FaqSection() {
     <section className="py-10 md:py-14 bg-transparent">
       <div className="container mx-auto px-4 max-w-3xl">
         <div className="text-center mb-8">
-          <span className="inline-block px-6 py-2.5 mb-5 rounded-full border border-white/40 bg-[#566049] text-white font-semibold tracking-[0.18em] uppercase text-xs">
+          <span className="inline-block px-6 py-2.5 mb-5 rounded-full border border-white/40 bg-[#12324D] text-white font-semibold tracking-[0.18em] uppercase text-xs">
             Preguntas Frecuentes
           </span>
-          <h2 className="font-heading text-4xl md:text-5xl font-bold text-[#2f3a2c] leading-tight">
+          <h2 className="font-heading text-4xl md:text-5xl font-bold text-[#142433] leading-tight">
             Respondemos a{" "}
-            <em className="text-[#c06a52] font-bold italic">
+            <em className="text-[#D46A2C] font-bold italic">
               tus preguntas
             </em>
           </h2>
@@ -57,11 +57,11 @@ export function FaqSection() {
                   onClick={() => setOpenIndex(isOpen ? null : i)}
                   aria-expanded={isOpen}>
 
-                  <span className="font-heading font-bold text-[#2f3a2c] text-lg md:text-xl">
+                  <span className="font-heading font-bold text-[#142433] text-lg md:text-xl">
                     {faq.q}
                   </span>
                   <span
-                    className="flex-shrink-0 w-9 h-9 rounded-full bg-[#566049] text-white flex items-center justify-center transition-colors"
+                    className="flex-shrink-0 w-9 h-9 rounded-full bg-[#12324D] text-white flex items-center justify-center transition-colors"
                     aria-hidden="true">
 
                     {isOpen ?

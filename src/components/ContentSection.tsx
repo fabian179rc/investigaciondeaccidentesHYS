@@ -1,43 +1,43 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { PackageOpen } from 'lucide-react';
+import React from "react";
+import { motion } from "framer-motion";
+import { PackageOpen } from "lucide-react";
 
 const modulos = [
-  { emoji: '🗺️', label: 'De Buscar Culpables a Encontrar Soluciones' },
-  { emoji: '📐', label: 'Protocolo de Respuesta Inmediata' },
-  { emoji: '📅', label: 'Recolección de Evidencia con Método Forense' },
-  { emoji: '⚠️', label: 'El Arte de la Entrevista sin Culpa' },
-  { emoji: '✅', label: 'Análisis de Causas Inmediatas' },
-  { emoji: '🔍', label: 'Análisis de Causas Raíz' },
-  { emoji: '📸', label: 'Clasificación y Severidad del Evento' },
-  { emoji: '📝', label: 'Redacción del Informe Técnico Profesional' },
-  { emoji: '🛠️', label: 'Acciones Correctivas que Generan Cambios' },
-  { emoji: '📊', label: 'Seguimiento y Cierre Trazable' },
-  { emoji: '🏭', label: 'Costos del Accidente como Herramienta de Gestión' },
-  { emoji: '🏆', label: 'Preparación ante Demandas y Pericias' },
+  { emoji: "🗺️", label: "De Buscar Culpables a Encontrar Soluciones" },
+  { emoji: "📐", label: "Protocolo de Respuesta Inmediata" },
+  { emoji: "📅", label: "Recolección de Evidencia con Método Forense" },
+  { emoji: "⚠️", label: "El Arte de la Entrevista sin Culpa" },
+  { emoji: "✅", label: "Análisis de Causas Inmediatas" },
+  { emoji: "🔍", label: "Análisis de Causas Raíz" },
+  { emoji: "📸", label: "Clasificación y Severidad del Evento" },
+  { emoji: "📝", label: "Redacción del Informe Técnico Profesional" },
+  { emoji: "🛠️", label: "Acciones Correctivas que Generan Cambios" },
+  { emoji: "📊", label: "Seguimiento y Cierre Trazable" },
+  { emoji: "🏭", label: "Costos del Accidente como Herramienta de Gestión" },
+  { emoji: "🏆", label: "Preparación ante Demandas y Pericias" },
 ];
 
 const temas = [
-  { emoji: '📋', label: 'Protocolo de respuesta inmediata' },
-  { emoji: '🔍', label: 'Recolección de evidencia' },
-  { emoji: '⚠️', label: 'Entrevistas profesionales' },
-  { emoji: '📝', label: 'Análisis de causas raíz' },
-  { emoji: '📊', label: 'Redacción de informes' },
-  { emoji: '✅', label: 'Acciones correctivas' },
-  { emoji: '👷', label: 'Clasificación de eventos' },
-  { emoji: '🏗️', label: 'Investigación en obra' },
-  { emoji: '🔥', label: 'Accidentes eléctricos y mecánicos' },
-  { emoji: '🧯', label: 'Costos y gestión directiva' },
-  { emoji: '📈', label: 'Cierre trazable del ciclo' },
-  { emoji: '➕', label: 'Y mucho más...' },
+  { emoji: "📋", label: "Protocolo de respuesta inmediata" },
+  { emoji: "🔍", label: "Recolección de evidencia" },
+  { emoji: "⚠️", label: "Entrevistas profesionales" },
+  { emoji: "📝", label: "Análisis de causas raíz" },
+  { emoji: "📊", label: "Redacción de informes" },
+  { emoji: "✅", label: "Acciones correctivas" },
+  { emoji: "👷", label: "Clasificación de eventos" },
+  { emoji: "🏗️", label: "Investigación en obra" },
+  { emoji: "🔥", label: "Accidentes eléctricos y mecánicos" },
+  { emoji: "🧯", label: "Costos y gestión directiva" },
+  { emoji: "📈", label: "Cierre trazable del ciclo" },
+  { emoji: "➕", label: "Y mucho más..." },
 ];
 
 const rubros = [
-  { emoji: '🏭', label: 'Industria' },
-  { emoji: '🏗️', label: 'Construcción' },
-  { emoji: '🚚', label: 'Logística' },
-  { emoji: '🛎️', label: 'Servicios' },
-  { emoji: '🏬', label: 'Comercio' },
+  { emoji: "🏭", label: "Industria" },
+  { emoji: "🏗️", label: "Construcción" },
+  { emoji: "🚚", label: "Logística" },
+  { emoji: "🛎️", label: "Servicios" },
+  { emoji: "🏬", label: "Comercio" },
 ];
 
 export function ContentSection() {
@@ -45,13 +45,13 @@ export function ContentSection() {
     <section className="py-10 md:py-14 bg-transparent">
       <div className="container mx-auto px-4 max-w-4xl">
         <div className="text-center mb-8">
-          <span className="inline-flex items-center gap-2 px-6 py-2.5 mb-5 rounded-full border border-white/40 bg-[#4A553F] text-white font-semibold tracking-[0.18em] uppercase text-xs">
-            <PackageOpen className="w-4 h-4 text-[#d4a017]" />
+          <span className="inline-flex items-center gap-2 px-6 py-2.5 mb-5 rounded-full border border-white/40 bg-[#12324D] text-white font-semibold tracking-[0.18em] uppercase text-xs">
+            <PackageOpen className="w-4 h-4 text-[#D46A2C]" />
             ¿Qué contiene?
           </span>
-          <h2 className="font-heading font-bold text-[#2f3a2c] text-3xl md:text-5xl leading-tight mb-4">
-            📦 12{' '}
-            <span className="italic text-[#5C6851]">Módulos Incluidos</span>
+          <h2 className="font-heading font-bold text-[#142433] text-3xl md:text-5xl leading-tight mb-4">
+            📦 12{" "}
+            <span className="italic text-[#2C5470]">Módulos Incluidos</span>
           </h2>
         </div>
 
@@ -68,7 +68,7 @@ export function ContentSection() {
               <span className="text-xl flex-shrink-0" aria-hidden="true">
                 {m.emoji}
               </span>
-              <span className="font-semibold text-[#2f3a2c] text-sm md:text-[15px] leading-tight">
+              <span className="font-semibold text-[#142433] text-sm md:text-[15px] leading-tight">
                 {m.label}
               </span>
             </motion.div>
@@ -76,7 +76,7 @@ export function ContentSection() {
         </div>
 
         <div className="mb-8">
-          <h3 className="font-heading font-bold text-[#2f3a2c] text-xl md:text-2xl mb-4 text-center">
+          <h3 className="font-heading font-bold text-[#142433] text-xl md:text-2xl mb-4 text-center">
             🎯 Cubre los Procesos Más Importantes
           </h3>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-4">
@@ -92,14 +92,14 @@ export function ContentSection() {
                 <span className="text-xl flex-shrink-0" aria-hidden="true">
                   {t.emoji}
                 </span>
-                <span className="font-semibold text-[#2f3a2c] text-sm md:text-[15px] leading-tight">
+                <span className="font-semibold text-[#142433] text-sm md:text-[15px] leading-tight">
                   {t.label}
                 </span>
               </motion.div>
             ))}
           </div>
           <p className="text-center text-slate-600 text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
-            💡 Cada módulo viene con formularios, modelos de redacción y
+            💡 Cada módulo viene con planillas, modelos de redacción y
             herramientas listas para usar desde el primer evento.
           </p>
         </div>
@@ -108,7 +108,7 @@ export function ContentSection() {
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="bg-[#4A553F] rounded-3xl p-5 md:p-7 shadow-sm text-center"
+          className="bg-[#12324D] rounded-3xl p-5 md:p-7 shadow-sm text-center"
         >
           <h3 className="font-heading font-bold text-white text-xl md:text-2xl mb-5">
             🏢 Adaptado a los rubros que más lo necesitan
@@ -124,14 +124,11 @@ export function ContentSection() {
               </span>
             ))}
           </div>
-          <p className="text-[#e6ddc7] text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
-            La metodología es universal. Los modelos siguen los
-            lineamientos generales de la{' '}
-            <span className="font-bold text-white">
-              normativa argentina
-            </span>{' '}
-            pero son adaptables a cualquier jurisdicción o sistema de
-            gestión.
+          <p className="text-[#CFE0E8] text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
+            La metodología es universal. Los modelos siguen los lineamientos
+            generales de la{" "}
+            <span className="font-bold text-white">normativa argentina</span>{" "}
+            pero son adaptables a cualquier jurisdicción o sistema de gestión.
           </p>
         </motion.div>
       </div>

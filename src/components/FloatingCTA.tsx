@@ -3,14 +3,28 @@ import { motion, AnimatePresence } from "framer-motion";
 import { scrollToOffer } from "../utils/scrollToOffer";
 
 export function FloatingCTA() {
-  const [visible, setVisible] = useState(false);
+  const [pastThreshold, setPastThreshold] = useState(false);
+  const [offerInView, setOfferInView] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setVisible(window.scrollY > 600);
+    const onScroll = () => setPastThreshold(window.scrollY > 600);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  useEffect(() => {
+    const offerEl = document.getElementById("comprar");
+    if (!offerEl) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => setOfferInView(entry.isIntersecting),
+      { threshold: 0.15 },
+    );
+    observer.observe(offerEl);
+    return () => observer.disconnect();
+  }, []);
+
+  const visible = pastThreshold && !offerInView;
 
   return (
     <AnimatePresence>
@@ -26,7 +40,7 @@ export function FloatingCTA() {
             <a
               href="#comprar"
               onClick={scrollToOffer}
-              className="inline-flex items-center justify-center gap-2 bg-[#B85C43] hover:bg-[#A34F38] text-white font-bold text-base px-8 py-4 rounded-full shadow-2xl shadow-[#B85C43]/40 border-2 border-white/20 transition-colors"
+              className="inline-flex items-center justify-center gap-2 bg-[#D46A2C] hover:bg-[#B85A22] text-white font-bold text-[11.5px] sm:text-base px-5 sm:px-8 py-3 sm:py-4 rounded-full shadow-2xl shadow-[#D46A2C]/40 border-2 border-white/20 transition-colors whitespace-nowrap"
             >
               🚀 SÍ, QUIERO MI SISTEMA DE INVESTIGACIÓN
             </a>

@@ -52,7 +52,7 @@ export function PricingSection() {
   return (
     <section
       id="pricing"
-      className="relative overflow-hidden bg-gradient-to-b from-[#5C6851] via-[#6A765E] to-[#4A553F] pt-12 md:pt-14 pb-0"
+      className="relative overflow-hidden bg-gradient-to-b from-[#2C5470] via-[#1B4A66] to-[#12324D] pt-12 md:pt-14 pb-0"
     >
       <div className="container mx-auto px-4 max-w-2xl text-center relative z-10">
         <span className="inline-block px-6 py-2.5 mb-6 rounded-full border border-white/30 bg-white/10 text-white/90 font-semibold tracking-[0.18em] uppercase text-xs">
@@ -60,7 +60,7 @@ export function PricingSection() {
         </span>
         <h2 className="font-heading text-3xl md:text-5xl font-bold text-white leading-tight mb-6">
           Sistema Maestro de{" "}
-          <em className="italic font-bold text-[#f0e6d2]">
+          <em className="italic font-bold text-[#CFE0E8]">
             Investigación de Accidentes HyS
           </em>
         </h2>
@@ -78,7 +78,7 @@ export function PricingSection() {
 
           <div className="absolute -top-3 -right-2 md:top-2 md:right-2 w-24 h-24 md:w-28 md:h-28 flex items-center justify-center">
             <div
-              className="absolute inset-0 bg-[#c0392b] rotate-12"
+              className="absolute inset-0 bg-[#B85A22] rotate-12"
               style={{
                 clipPath:
                   "polygon(50% 0%, 61% 12%, 78% 6%, 79% 24%, 96% 30%, 86% 45%, 100% 58%, 83% 64%, 86% 82%, 68% 80%, 60% 97%, 47% 84%, 30% 92%, 28% 73%, 9% 72%, 19% 56%, 4% 45%, 21% 38%, 14% 20%, 33% 22%, 38% 4%)",
@@ -104,18 +104,18 @@ export function PricingSection() {
             <span className="line-through">$74.940 ARS</span>
           </div>
 
-          <div className="inline-flex items-center gap-2 bg-[#B85C43] text-white font-bold px-5 py-2.5 rounded-full text-sm mb-5">
+          <div className="inline-flex items-center gap-2 bg-[#D46A2C] text-white font-bold px-5 py-2.5 rounded-full text-sm mb-5">
             <Flame className="w-4 h-4" /> 73% OFF — OFERTA DE LANZAMIENTO
           </div>
 
           <p className="text-slate-500 text-base mb-1">Tu inversión hoy:</p>
-          <div className="font-heading text-6xl md:text-7xl font-bold text-[#B85C43] leading-none mb-2">
+          <div className="font-heading text-6xl md:text-7xl font-bold text-[#D46A2C] leading-none mb-2">
             $19.990
           </div>
           <p className="text-slate-500 text-sm mb-5">
             Pagás una sola vez. Acceso para siempre.
           </p>
-          <p className="text-[#B85C43] font-semibold text-base leading-snug mb-6">
+          <p className="text-[#D46A2C] font-semibold text-base leading-snug mb-6">
             ⏳ El precio sube al terminar el lanzamiento.
           </p>
 
@@ -123,7 +123,7 @@ export function PricingSection() {
             {timeBlocks.map((block) => (
               <div
                 key={block.label}
-                className="bg-[#3b4439] text-white rounded-2xl px-4 py-4 min-w-[84px]"
+                className="bg-[#0D2438] text-white rounded-2xl px-4 py-4 min-w-[84px]"
               >
                 <div className="font-heading text-4xl md:text-5xl font-bold leading-none">
                   {String(block.value).padStart(2, "0")}
@@ -143,12 +143,12 @@ export function PricingSection() {
             whileTap={{
               scale: 0.98,
             }}
-            className="flex items-center justify-center gap-3 w-full bg-[#B85C43] hover:bg-[#A34F38] text-white font-bold text-lg md:text-xl px-6 py-5 rounded-full shadow-lg shadow-[#B85C43]/30 transition-colors mb-6"
+            className="flex items-center justify-center gap-2 sm:gap-3 w-full bg-[#D46A2C] hover:bg-[#B85A22] text-white font-bold text-[11.5px] sm:text-base md:text-lg px-4 sm:px-6 py-4 sm:py-5 rounded-full shadow-lg shadow-[#D46A2C]/30 transition-colors mb-6 whitespace-nowrap md:whitespace-normal"
           >
             <span className="flex items-center gap-2 text-center">
               🚀 SÍ, QUIERO MI SISTEMA DE INVESTIGACIÓN
             </span>
-            <ArrowRight className="w-6 h-6 flex-shrink-0" />
+            <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 md:w-6 md:h-6 flex-shrink-0" />
           </motion.a>
 
           <div className="flex flex-col items-center gap-2 text-sm text-slate-500 font-medium">
