@@ -42,7 +42,7 @@ export function HeroSection() {
             duration: 0.6,
             delay: 0.1,
           }}
-          className="font-heading md:text-5xl lg:text-6xl font-extrabold text-[#142433] mb-7 md:mb-8 text-[42px] leading-snug md:leading-tight px-1"
+          className="font-heading md:text-5xl lg:text-6xl font-extrabold text-[#142433] mb-7 md:mb-8 text-[40px] leading-snug md:leading-tight px-1"
         >
           Tu investigación te protege...
           <br />
@@ -62,18 +62,24 @@ export function HeroSection() {
             duration: 0.6,
             delay: 0.2,
           }}
-          className="mx-auto mb-4 md:mb-6 w-full max-w-[300px] sm:max-w-sm md:max-w-md"
+          className="mx-auto w-full max-w-[430px] sm:max-w-[498px] md:max-w-[562px] lg:max-w-[626px]"
         >
-          <img
-            src={`${import.meta.env.BASE_URL}sistemamaestro-mockup.webp`}
-            alt="Sistema Maestro de Investigación de Accidentes HyS"
-            width={672}
-            height={672}
-            loading="eager"
-            fetchPriority="high"
-            decoding="async"
-            className="w-full h-auto aspect-square object-contain rounded-2xl"
-          />
+          <picture>
+            <source
+              media="(min-width: 768px)"
+              srcSet={`${import.meta.env.BASE_URL}sistemamaestro-mockup.png`}
+            />
+            <img
+              src={`${import.meta.env.BASE_URL}sistemamaestro-mockup-mobile.png`}
+              alt="Sistema Maestro de Investigación de Accidentes HyS"
+              width={672}
+              height={672}
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
+              className="w-full h-auto rounded-2xl"
+            />
+          </picture>
         </motion.div>
 
         <motion.p
@@ -89,7 +95,7 @@ export function HeroSection() {
             duration: 0.6,
             delay: 0.3,
           }}
-          className="md:text-xl text-slate-600 mb-4 md:mb-6 max-w-3xl mx-auto text-[13px] mt-16 md:mt-16 leading-relaxed px-3"
+          className="md:text-xl text-slate-600 mb-4 md:mb-6 max-w-3xl mx-auto text-[13px] mt-2 md:mt-16 leading-relaxed px-3"
         >
           Metodología Lista, Planillas e informes técnicos listos para
           investigar con rigor, encontrar causas reales y cerrar el ciclo
@@ -109,7 +115,7 @@ export function HeroSection() {
             duration: 0.6,
             delay: 0.4,
           }}
-          className="flex flex-col items-center mt-4 md:mt-14"
+          className="flex flex-col items-center mt-4 md:mt-4"
         >
           <motion.a
             href="#comprar"

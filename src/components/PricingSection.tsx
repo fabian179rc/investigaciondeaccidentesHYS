@@ -66,15 +66,21 @@ export function PricingSection() {
         </h2>
 
         <div className="relative inline-block mb-2 w-full max-w-md mx-auto">
-          <img
-            src={`${import.meta.env.BASE_URL}sistemamaestro-mockup.webp`}
-            alt="Sistema Maestro de Investigación de Accidentes HyS"
-            width={672}
-            height={672}
-            loading="lazy"
-            decoding="async"
-            className="w-full h-auto rounded-2xl shadow-2xl shadow-black/20"
-          />
+          <picture>
+            <source
+              media="(min-width: 768px)"
+              srcSet={`${import.meta.env.BASE_URL}sistemamaestro-mockup.png`}
+            />
+            <img
+              src={`${import.meta.env.BASE_URL}sistemamaestro-mockup-mobile.png`}
+              alt="Sistema Maestro de Investigación de Accidentes HyS"
+              width={672}
+              height={672}
+              loading="lazy"
+              decoding="async"
+              className="w-full h-auto rounded-2xl shadow-2xl shadow-black/20"
+            />
+          </picture>
 
           <div className="absolute -top-3 -right-2 md:top-2 md:right-2 w-24 h-24 md:w-28 md:h-28 flex items-center justify-center">
             <div

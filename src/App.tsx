@@ -7,7 +7,9 @@ const PAGE_TITLE =
   "Sistema Maestro de Investigación de Accidentes HyS — Metodología, Formularios e Informes Técnicos";
 const PAGE_DESC =
   "Metodología, formularios e informes técnicos listos para investigar con rigor, encontrar causas reales y cerrar el ciclo preventivo.";
-const HERO_IMAGE = `${import.meta.env.BASE_URL}sistemamaestro-mockup.webp`;
+const HERO_IMAGE_MOBILE = `${import.meta.env.BASE_URL}sistemamaestro-mockup-mobile.png`;
+const HERO_IMAGE_DESKTOP = `${import.meta.env.BASE_URL}sistemamaestro-mockup.png`;
+const HERO_IMAGE = HERO_IMAGE_DESKTOP;
 
 const SITE_URL = "https://placeholder.com";
 function setMeta(attr: "name" | "property", key: string, content: string) {
@@ -47,9 +49,15 @@ export function App() {
     addLink("preconnect", "https://fonts.gstatic.com", {
       crossorigin: "",
     });
-    addLink("preload", HERO_IMAGE, {
+    addLink("preload", HERO_IMAGE_MOBILE, {
       as: "image",
       fetchpriority: "high",
+      media: "(max-width: 767px)",
+    });
+    addLink("preload", HERO_IMAGE_DESKTOP, {
+      as: "image",
+      fetchpriority: "high",
+      media: "(min-width: 768px)",
     });
     addLink("canonical", SITE_URL);
     setMeta("name", "description", PAGE_DESC);
